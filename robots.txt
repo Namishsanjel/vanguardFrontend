@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add your live domain to src/config.mjs and rebuild to generate sitemap.xml.
